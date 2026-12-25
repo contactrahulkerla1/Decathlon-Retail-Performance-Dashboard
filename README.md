@@ -4,8 +4,6 @@ A one-page interactive Power BI report that tracks sales, profitability, orders 
  
 > Portfolio project for learning purposes. Not affiliated with or endorsed by Decathlon.
  
-![Dashboard preview](images/dashboard.png)
- 
 ## Business problem
  
 A retail management team wants a single view to answer:
